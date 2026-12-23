@@ -4,6 +4,8 @@ Public dataset of Shopify app pricing, maintained at **[apppricedb.com](https://
 Every figure is read from the vendor's own pricing page and carries the date it was read.
 **21 apps**, last full check **2026-11-27**.
 
+**Full report:** [2026 Shopify App Pricing Report](https://apppricedb.com/report/2026-shopify-app-pricing/) — 32 apps, 62 billing rules, 114 checked answers (PDF, JSON, CSV).
+
 ## What is in here
 
 - `data/prices.json` — the whole dataset: app name, category, billing unit, every published plan with its price string exactly as the vendor states it, the source URL, and notes on what the headline price hides.
