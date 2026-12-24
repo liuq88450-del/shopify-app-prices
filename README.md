@@ -6,6 +6,8 @@ Every figure is read from the vendor's own pricing page and carries the date it 
 
 **Full report:** [2026 Shopify App Pricing Report](https://apppricedb.com/report/2026-shopify-app-pricing/) — 32 apps, 62 billing rules, 114 checked answers (PDF, JSON, CSV).
 
+**AI search visibility check:** 20 buyer-style questions put to Google Gemini, a one-page report showing what the AI says about your brand and competitors, and 3 fixes. [Order on Fiverr →](https://www.fiverr.com/apppricedb/run-an-ai-search-visibility-geo-and-aeo-audit-for-your-brand)
+
 ## What is in here
 
 - `data/prices.json` — the whole dataset: app name, category, billing unit, every published plan with its price string exactly as the vendor states it, the source URL, and notes on what the headline price hides.
